@@ -1,5 +1,5 @@
 # CESE - Sistemas Operativos de Tiempo Real
-## Trabajo Práctico N°: 3 - Sincronizacion de Tareas de FreeRTOS
+## Trabajo Práctico N°: 3 - Sincronización de Tareas de FreeRTOS
 ### 26Co2026-1 
 ### Responsable de la entrega:
 | N° SIU | Apellidos, Nombres     | Fecha    | Deadline | 
